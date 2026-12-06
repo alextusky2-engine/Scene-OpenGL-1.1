@@ -7,3 +7,5 @@ Created in Visual Studio 2019 and tested on Windows XP and Windows 11.
 
 ![alt text](https://github.com/alextusky2-engine/Scene-OpenGL-1.1/blob/main/2.png)
 ![alt text](https://github.com/alextusky2-engine/Scene-OpenGL-1.1/blob/main/1.png)
+
+When building, it should be set to Release x86.
